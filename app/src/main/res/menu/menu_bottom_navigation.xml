@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/glideFragment"
+        android:title="@string/title_glide" />
+
+    <item
+        android:id="@+id/picassoFragment"
+        android:title="@string/title_picasso" />
+
+    <item
+        android:id="@+id/coilFragment"
+        android:title="@string/title_coil" />
+
+</menu>

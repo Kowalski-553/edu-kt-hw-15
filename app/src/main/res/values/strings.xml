@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">edu-kt-hw-15</string>
+    <string name="app_name">Загрузка изображений</string>
+
+    <string name="title_glide">Glide</string>
+    <string name="title_picasso">Picasso</string>
+    <string name="title_coil">Coil</string>
+
+    <string name="image_content_description">Изображение, загруженное библиотекой</string>
 </resources>
